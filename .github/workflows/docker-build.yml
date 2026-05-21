@@ -41,5 +41,5 @@ jobs:
           context: .
           platforms: linux/amd64
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/ztjj-vllm-cu128:0.1
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/ztjj-vllm-cu128:0.2
           provenance: false
