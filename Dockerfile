@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN python -m pip install -U pip setuptools wheel uv
 
-RUN uv pip install --system --link-mode=copy vllm --torch-backend=cu128
+RUN uv pip install --system --link-mode=copy "vllm==0.11.1" --torch-backend=cu128
 
 RUN python -m pip install --no-cache-dir pandas pyarrow requests tqdm
 
